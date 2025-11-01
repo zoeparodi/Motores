@@ -1,0 +1,562 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AD0FEEA1-DBD4-D5BD-EE90-FD4DC521B487}|Assembly-CSharp.csproj|c:\\users\\martin\\desktop\\commedia\\dante0.1\\assets\\scriptsmartin\\player2controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD0FEEA1-DBD4-D5BD-EE90-FD4DC521B487}|Assembly-CSharp.csproj|solutionrelative:assets\\scriptsmartin\\player2controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD0FEEA1-DBD4-D5BD-EE90-FD4DC521B487}|Assembly-CSharp.csproj|c:\\users\\martin\\desktop\\commedia\\dante0.1\\assets\\scriptsmartin\\telatransport2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD0FEEA1-DBD4-D5BD-EE90-FD4DC521B487}|Assembly-CSharp.csproj|solutionrelative:assets\\scriptsmartin\\telatransport2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD0FEEA1-DBD4-D5BD-EE90-FD4DC521B487}|Assembly-CSharp.csproj|C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\assets\\scriptsmartin\\teletransport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD0FEEA1-DBD4-D5BD-EE90-FD4DC521B487}|Assembly-CSharp.csproj|solutionrelative:assets\\scriptsmartin\\teletransport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Martin\\Desktop\\RemainsArt\\projectclosedforest\\Assets\\Scripts\\PlayerController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Martin\\Desktop\\RemainsArt\\Commedia2.0\\Assets\\ScriptsLuis\\Door1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Martin\\Desktop\\RemainsArt\\Commedia2.0\\Assets\\ScriptsLuis\\Lock1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\Scripts\\ObjectsDetection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\ObjectsDetection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\Scripts\\Player1Controller_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Player1Controller_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\Scripts\\Player1Controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Player1Controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Martin\\Desktop\\RemainsArt\\Commedia2.0\\Assets\\ScriptsLuis\\DanteController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Martin\\Desktop\\RemainsArt\\Commedia2.0\\Assets\\ScriptsLuis\\PlayersController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\Scripts\\detection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\detection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Martin\\Desktop\\RemainsArt\\Commedia2.0\\Assets\\ScriptsLuis\\SwitchCharacter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{921F8BF8-9ADA-5F7F-4385-AD77D08B81F6}|Assembly-CSharp-Editor.csproj|C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\assets\\tutorialinfo\\scripts\\editor\\readmeeditor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{921F8BF8-9ADA-5F7F-4385-AD77D08B81F6}|Assembly-CSharp-Editor.csproj|solutionrelative:assets\\tutorialinfo\\scripts\\editor\\readmeeditor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Martin\\Desktop\\RemainsArt\\Commedia2.0\\Assets\\ScriptsLuis\\Targeting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Martin\\Desktop\\RemainsArt\\Commedia2.0\\Assets\\ScriptsLuis\\CameraMoves.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\Scripts\\FloatingText.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\FloatingText.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\Scripts\\Telatransport2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Telatransport2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\Scripts\\Teletransport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Teletransport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\Scripts\\FearTarget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\FearTarget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\Scripts\\Selected.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Selected.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\Scripts\\Player2Controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Player2Controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\Scripts\\ChairTarget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\ChairTarget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\Scripts\\Door1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Door1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\Scripts\\Unlock1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Unlock1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\Scripts\\Ligh1Selected.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Ligh1Selected.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\Scripts\\VirgilioTarget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\VirgilioTarget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\Scripts\\DanteTarget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\DanteTarget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\Scripts\\DanteController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\DanteController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\Scripts\\Player3Controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Player3Controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\Scripts\\SwitchPlayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\SwitchPlayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\Scripts\\AudioManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\AudioManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\Scripts\\BoxTarget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\BoxTarget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\Scripts\\CameraFollow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\CameraFollow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 281,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Player2Controller.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\ScriptsMartin\\Player2Controller.cs",
+              "RelativeDocumentMoniker": "Assets\\ScriptsMartin\\Player2Controller.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\ScriptsMartin\\Player2Controller.cs",
+              "RelativeToolTip": "Assets\\ScriptsMartin\\Player2Controller.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T15:16:48.223Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Telatransport2.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\ScriptsMartin\\Telatransport2.cs",
+              "RelativeDocumentMoniker": "Assets\\ScriptsMartin\\Telatransport2.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\ScriptsMartin\\Telatransport2.cs",
+              "RelativeToolTip": "Assets\\ScriptsMartin\\Telatransport2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T15:16:27.027Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Teletransport.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\ScriptsMartin\\Teletransport.cs",
+              "RelativeDocumentMoniker": "Assets\\ScriptsMartin\\Teletransport.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\ScriptsMartin\\Teletransport.cs",
+              "RelativeToolTip": "Assets\\ScriptsMartin\\Teletransport.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T15:15:33.358Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PlayerController.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\RemainsArt\\projectclosedforest\\Assets\\Scripts\\PlayerController.cs",
+              "RelativeDocumentMoniker": "..\\..\\RemainsArt\\projectclosedforest\\Assets\\Scripts\\PlayerController.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\RemainsArt\\projectclosedforest\\Assets\\Scripts\\PlayerController.cs",
+              "RelativeToolTip": "..\\..\\RemainsArt\\projectclosedforest\\Assets\\Scripts\\PlayerController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T11:30:17.762Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Door1.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\RemainsArt\\Commedia2.0\\Assets\\ScriptsLuis\\Door1.cs",
+              "RelativeDocumentMoniker": "..\\..\\RemainsArt\\Commedia2.0\\Assets\\ScriptsLuis\\Door1.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\RemainsArt\\Commedia2.0\\Assets\\ScriptsLuis\\Door1.cs",
+              "RelativeToolTip": "..\\..\\RemainsArt\\Commedia2.0\\Assets\\ScriptsLuis\\Door1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T21:12:02.424Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Lock1.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\RemainsArt\\Commedia2.0\\Assets\\ScriptsLuis\\Lock1.cs",
+              "RelativeDocumentMoniker": "..\\..\\RemainsArt\\Commedia2.0\\Assets\\ScriptsLuis\\Lock1.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\RemainsArt\\Commedia2.0\\Assets\\ScriptsLuis\\Lock1.cs",
+              "RelativeToolTip": "..\\..\\RemainsArt\\Commedia2.0\\Assets\\ScriptsLuis\\Lock1.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T21:08:14.561Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DanteController.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\RemainsArt\\Commedia2.0\\Assets\\ScriptsLuis\\DanteController.cs",
+              "RelativeDocumentMoniker": "..\\..\\RemainsArt\\Commedia2.0\\Assets\\ScriptsLuis\\DanteController.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\RemainsArt\\Commedia2.0\\Assets\\ScriptsLuis\\DanteController.cs",
+              "RelativeToolTip": "..\\..\\RemainsArt\\Commedia2.0\\Assets\\ScriptsLuis\\DanteController.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAAFUAAABbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-12T19:19:06.935Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PlayersController.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\RemainsArt\\Commedia2.0\\Assets\\ScriptsLuis\\PlayersController.cs",
+              "RelativeDocumentMoniker": "..\\..\\RemainsArt\\Commedia2.0\\Assets\\ScriptsLuis\\PlayersController.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\RemainsArt\\Commedia2.0\\Assets\\ScriptsLuis\\PlayersController.cs",
+              "RelativeToolTip": "..\\..\\RemainsArt\\Commedia2.0\\Assets\\ScriptsLuis\\PlayersController.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T20:47:44.38Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Targeting.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\RemainsArt\\Commedia2.0\\Assets\\ScriptsLuis\\Targeting.cs",
+              "RelativeDocumentMoniker": "..\\..\\RemainsArt\\Commedia2.0\\Assets\\ScriptsLuis\\Targeting.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\RemainsArt\\Commedia2.0\\Assets\\ScriptsLuis\\Targeting.cs",
+              "RelativeToolTip": "..\\..\\RemainsArt\\Commedia2.0\\Assets\\ScriptsLuis\\Targeting.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T03:12:11.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "SwitchCharacter.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\RemainsArt\\Commedia2.0\\Assets\\ScriptsLuis\\SwitchCharacter.cs",
+              "RelativeDocumentMoniker": "..\\..\\RemainsArt\\Commedia2.0\\Assets\\ScriptsLuis\\SwitchCharacter.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\RemainsArt\\Commedia2.0\\Assets\\ScriptsLuis\\SwitchCharacter.cs",
+              "RelativeToolTip": "..\\..\\RemainsArt\\Commedia2.0\\Assets\\ScriptsLuis\\SwitchCharacter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T23:46:51.987Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CameraMoves.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\RemainsArt\\Commedia2.0\\Assets\\ScriptsLuis\\CameraMoves.cs",
+              "RelativeDocumentMoniker": "..\\..\\RemainsArt\\Commedia2.0\\Assets\\ScriptsLuis\\CameraMoves.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\RemainsArt\\Commedia2.0\\Assets\\ScriptsLuis\\CameraMoves.cs",
+              "RelativeToolTip": "..\\..\\RemainsArt\\Commedia2.0\\Assets\\ScriptsLuis\\CameraMoves.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAADQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T21:25:38.686Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "FloatingText.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\Scripts\\FloatingText.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\FloatingText.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\Scripts\\FloatingText.cs",
+              "RelativeToolTip": "Assets\\Scripts\\FloatingText.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwBcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T03:10:18.25Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Telatransport2.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\Scripts\\Telatransport2.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Telatransport2.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\Scripts\\Telatransport2.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Telatransport2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T19:33:56.198Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Teletransport.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\Scripts\\Teletransport.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Teletransport.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\Scripts\\Teletransport.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Teletransport.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T19:27:49.683Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "FearTarget.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\Scripts\\FearTarget.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\FearTarget.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\Scripts\\FearTarget.cs",
+              "RelativeToolTip": "Assets\\Scripts\\FearTarget.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T11:05:51.515Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Selected.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\Scripts\\Selected.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Selected.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\Scripts\\Selected.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Selected.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAowGcAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T11:19:05.724Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Player2Controller.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\Scripts\\Player2Controller.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Player2Controller.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\Scripts\\Player2Controller.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Player2Controller.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAQwHUAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T20:01:14.687Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ChairTarget.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\Scripts\\ChairTarget.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\ChairTarget.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\Scripts\\ChairTarget.cs",
+              "RelativeToolTip": "Assets\\Scripts\\ChairTarget.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T23:31:14.62Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Door1.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\Scripts\\Door1.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Door1.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\Scripts\\Door1.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Door1.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwCwAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T21:12:55.996Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Unlock1.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\Scripts\\Unlock1.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Unlock1.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\Scripts\\Unlock1.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Unlock1.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwCMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T21:10:25.55Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Ligh1Selected.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\Scripts\\Ligh1Selected.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Ligh1Selected.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\Scripts\\Ligh1Selected.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Ligh1Selected.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T13:19:51.279Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ObjectsDetection.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\Scripts\\ObjectsDetection.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\ObjectsDetection.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\Scripts\\ObjectsDetection.cs",
+              "RelativeToolTip": "Assets\\Scripts\\ObjectsDetection.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T13:52:25.669Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "VirgilioTarget.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\Scripts\\VirgilioTarget.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\VirgilioTarget.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\Scripts\\VirgilioTarget.cs",
+              "RelativeToolTip": "Assets\\Scripts\\VirgilioTarget.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T13:29:13.512Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "DanteTarget.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\Scripts\\DanteTarget.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\DanteTarget.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\Scripts\\DanteTarget.cs",
+              "RelativeToolTip": "Assets\\Scripts\\DanteTarget.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T13:19:58.914Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "DanteController.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\Scripts\\DanteController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\DanteController.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\Scripts\\DanteController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\DanteController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T12:45:28.271Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Player1Controller.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\Scripts\\Player1Controller.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Player1Controller.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\Scripts\\Player1Controller.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Player1Controller.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T12:37:44.297Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Player3Controller.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\Scripts\\Player3Controller.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Player3Controller.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\Scripts\\Player3Controller.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Player3Controller.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T19:12:56.611Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "SwitchPlayer.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\Scripts\\SwitchPlayer.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\SwitchPlayer.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\Scripts\\SwitchPlayer.cs",
+              "RelativeToolTip": "Assets\\Scripts\\SwitchPlayer.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAkwEQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T18:38:26.635Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ReadmeEditor.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\TutorialInfo\\Scripts\\Editor\\ReadmeEditor.cs",
+              "RelativeDocumentMoniker": "Assets\\TutorialInfo\\Scripts\\Editor\\ReadmeEditor.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\TutorialInfo\\Scripts\\Editor\\ReadmeEditor.cs",
+              "RelativeToolTip": "Assets\\TutorialInfo\\Scripts\\Editor\\ReadmeEditor.cs",
+              "ViewState": "AgIAAGcAAAAAAAAAAADgvzoAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T10:54:35.72Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "detection.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\Scripts\\detection.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\detection.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\Scripts\\detection.cs",
+              "RelativeToolTip": "Assets\\Scripts\\detection.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T02:49:03.134Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "AudioManager.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\Scripts\\AudioManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\AudioManager.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\Scripts\\AudioManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\AudioManager.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwCsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T19:50:17.967Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "BoxTarget.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\Scripts\\BoxTarget.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\BoxTarget.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\Scripts\\BoxTarget.cs",
+              "RelativeToolTip": "Assets\\Scripts\\BoxTarget.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T12:12:57.461Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "CameraFollow.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\Scripts\\CameraFollow.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\CameraFollow.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\Scripts\\CameraFollow.cs",
+              "RelativeToolTip": "Assets\\Scripts\\CameraFollow.cs",
+              "ViewState": "AgIAAHEAAAAAAAAAAAAAADIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T21:27:56.908Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Player1Controller_1.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\Scripts\\Player1Controller_1.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Player1Controller_1.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Commedia\\Dante0.1\\Assets\\Scripts\\Player1Controller_1.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Player1Controller_1.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T21:14:47.392Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,811 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|c:\\users\\martin\\desktop\\luis moltrasio\\commedia\\assets\\allscripts\\door1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:assets\\allscripts\\door1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B689DC8E-52C8-456C-D908-DC84D7287227}|Assembly-CSharp.csproj|C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\assets\\currentscripts\\swordlimbofromabstract.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B689DC8E-52C8-456C-D908-DC84D7287227}|Assembly-CSharp.csproj|solutionrelative:assets\\currentscripts\\swordlimbofromabstract.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B689DC8E-52C8-456C-D908-DC84D7287227}|Assembly-CSharp.csproj|C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\assets\\currentscripts\\limbobookfabstract.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B689DC8E-52C8-456C-D908-DC84D7287227}|Assembly-CSharp.csproj|solutionrelative:assets\\currentscripts\\limbobookfabstract.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B689DC8E-52C8-456C-D908-DC84D7287227}|Assembly-CSharp.csproj|C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\assets\\currentscripts\\mclicksfromabstract.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B689DC8E-52C8-456C-D908-DC84D7287227}|Assembly-CSharp.csproj|solutionrelative:assets\\currentscripts\\mclicksfromabstract.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B689DC8E-52C8-456C-D908-DC84D7287227}|Assembly-CSharp.csproj|C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\assets\\currentscripts\\cursorfromabstract.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B689DC8E-52C8-456C-D908-DC84D7287227}|Assembly-CSharp.csproj|solutionrelative:assets\\currentscripts\\cursorfromabstract.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B689DC8E-52C8-456C-D908-DC84D7287227}|Assembly-CSharp.csproj|C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\assets\\currentscripts\\selectfromabstract.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B689DC8E-52C8-456C-D908-DC84D7287227}|Assembly-CSharp.csproj|solutionrelative:assets\\currentscripts\\selectfromabstract.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B689DC8E-52C8-456C-D908-DC84D7287227}|Assembly-CSharp.csproj|C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\assets\\currentscripts\\scrollfromabstract.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B689DC8E-52C8-456C-D908-DC84D7287227}|Assembly-CSharp.csproj|solutionrelative:assets\\currentscripts\\scrollfromabstract.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\AbstrctSelect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\CurrentScripts\\AbstrctSelect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\Actions(Reading).cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\CurrentScripts\\Actions(Reading).cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\Books.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\CurrentScripts\\Books.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\RightClick.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\CurrentScripts\\RightClick.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B689DC8E-52C8-456C-D908-DC84D7287227}|Assembly-CSharp.csproj|C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\assets\\allscripts\\ligh1selected.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B689DC8E-52C8-456C-D908-DC84D7287227}|Assembly-CSharp.csproj|solutionrelative:assets\\allscripts\\ligh1selected.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B689DC8E-52C8-456C-D908-DC84D7287227}|Assembly-CSharp.csproj|C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\assets\\allscripts\\selected.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B689DC8E-52C8-456C-D908-DC84D7287227}|Assembly-CSharp.csproj|solutionrelative:assets\\allscripts\\selected.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\NewMonoBehaviourScript1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\CurrentScripts\\NewMonoBehaviourScript1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\test.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\CurrentScripts\\test.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\BookTrigger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\CurrentScripts\\BookTrigger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B689DC8E-52C8-456C-D908-DC84D7287227}|Assembly-CSharp.csproj|C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\assets\\currentscripts\\labelfromabstract.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B689DC8E-52C8-456C-D908-DC84D7287227}|Assembly-CSharp.csproj|solutionrelative:assets\\currentscripts\\labelfromabstract.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\Selected.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\CurrentScripts\\Selected.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B689DC8E-52C8-456C-D908-DC84D7287227}|Assembly-CSharp.csproj|C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\assets\\currentscripts\\playermovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B689DC8E-52C8-456C-D908-DC84D7287227}|Assembly-CSharp.csproj|solutionrelative:assets\\currentscripts\\playermovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B689DC8E-52C8-456C-D908-DC84D7287227}|Assembly-CSharp.csproj|C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\assets\\currentscripts\\playercontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B689DC8E-52C8-456C-D908-DC84D7287227}|Assembly-CSharp.csproj|solutionrelative:assets\\currentscripts\\playercontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B689DC8E-52C8-456C-D908-DC84D7287227}|Assembly-CSharp.csproj|C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\assets\\currentscripts\\musiccontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B689DC8E-52C8-456C-D908-DC84D7287227}|Assembly-CSharp.csproj|solutionrelative:assets\\currentscripts\\musiccontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B689DC8E-52C8-456C-D908-DC84D7287227}|Assembly-CSharp.csproj|C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\assets\\allscripts\\player2controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B689DC8E-52C8-456C-D908-DC84D7287227}|Assembly-CSharp.csproj|solutionrelative:assets\\allscripts\\player2controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\Player2Controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\CurrentScripts\\Player2Controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B689DC8E-52C8-456C-D908-DC84D7287227}|Assembly-CSharp.csproj|C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\assets\\currentscripts\\playeranimations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B689DC8E-52C8-456C-D908-DC84D7287227}|Assembly-CSharp.csproj|solutionrelative:assets\\currentscripts\\playeranimations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B689DC8E-52C8-456C-D908-DC84D7287227}|Assembly-CSharp.csproj|C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\assets\\currentscripts\\followtarget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B689DC8E-52C8-456C-D908-DC84D7287227}|Assembly-CSharp.csproj|solutionrelative:assets\\currentscripts\\followtarget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\ScrollDown.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\CurrentScripts\\ScrollDown.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\OldScripts\\ScrollDown.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\OldScripts\\ScrollDown.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\FearTarget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\CurrentScripts\\FearTarget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\Unlock1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\CurrentScripts\\Unlock1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\TargetBottle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\CurrentScripts\\TargetBottle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\Ligh1Selected.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\CurrentScripts\\Ligh1Selected.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\Teletransport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\CurrentScripts\\Teletransport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\OldScripts\\ZoomTarget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\OldScripts\\ZoomTarget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\OldScripts\\Interactions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\OldScripts\\Interactions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\BookSelect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\CurrentScripts\\BookSelect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\Interactions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\CurrentScripts\\Interactions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\NewMonoBehaviourScript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\CurrentScripts\\NewMonoBehaviourScript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\Actions_Reading.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\CurrentScripts\\Actions_Reading.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\Actions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\CurrentScripts\\Actions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\MClicks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\CurrentScripts\\MClicks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\Scroll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\CurrentScripts\\Scroll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\CursorSelect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\CurrentScripts\\CursorSelect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\ScrollHerecy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\CurrentScripts\\ScrollHerecy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\AbstractMClicks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\CurrentScripts\\AbstractMClicks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\AbstractScroll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\CurrentScripts\\AbstractScroll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\AbstractLabel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\CurrentScripts\\AbstractLabel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\AbstractSelect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\CurrentScripts\\AbstractSelect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\AbstractCursor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\CurrentScripts\\AbstractCursor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Door1.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\Allscripts\\Door1.cs",
+              "RelativeDocumentMoniker": "Assets\\Allscripts\\Door1.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\Allscripts\\Door1.cs",
+              "RelativeToolTip": "Assets\\Allscripts\\Door1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T13:10:53.645Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SwordLimboFromAbstract.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\SwordLimboFromAbstract.cs",
+              "RelativeDocumentMoniker": "Assets\\CurrentScripts\\SwordLimboFromAbstract.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\SwordLimboFromAbstract.cs",
+              "RelativeToolTip": "Assets\\CurrentScripts\\SwordLimboFromAbstract.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T13:09:07.252Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LimboBookFAbstract.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\LimboBookFAbstract.cs",
+              "RelativeDocumentMoniker": "Assets\\CurrentScripts\\LimboBookFAbstract.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\LimboBookFAbstract.cs",
+              "RelativeToolTip": "Assets\\CurrentScripts\\LimboBookFAbstract.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwAcAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T11:50:40.677Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MClicksFromAbstract.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\MClicksFromAbstract.cs",
+              "RelativeDocumentMoniker": "Assets\\CurrentScripts\\MClicksFromAbstract.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\MClicksFromAbstract.cs",
+              "RelativeToolTip": "Assets\\CurrentScripts\\MClicksFromAbstract.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAmwDYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T11:01:43.989Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "AbstractMClicks.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\AbstractMClicks.cs",
+              "RelativeDocumentMoniker": "Assets\\CurrentScripts\\AbstractMClicks.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\AbstractMClicks.cs",
+              "RelativeToolTip": "Assets\\CurrentScripts\\AbstractMClicks.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAgwFAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T10:48:46.428Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ScrollFromAbstract.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\ScrollFromAbstract.cs",
+              "RelativeDocumentMoniker": "Assets\\CurrentScripts\\ScrollFromAbstract.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\ScrollFromAbstract.cs",
+              "RelativeToolTip": "Assets\\CurrentScripts\\ScrollFromAbstract.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T02:24:34.086Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Scroll.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\Scroll.cs",
+              "RelativeDocumentMoniker": "Assets\\CurrentScripts\\Scroll.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\Scroll.cs",
+              "RelativeToolTip": "Assets\\CurrentScripts\\Scroll.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwAsAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T02:20:45.173Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "AbstractScroll.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\AbstractScroll.cs",
+              "RelativeDocumentMoniker": "Assets\\CurrentScripts\\AbstractScroll.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\AbstractScroll.cs",
+              "RelativeToolTip": "Assets\\CurrentScripts\\AbstractScroll.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAoAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T02:20:15.882Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "MClicks.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\MClicks.cs",
+              "RelativeDocumentMoniker": "Assets\\CurrentScripts\\MClicks.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\MClicks.cs",
+              "RelativeToolTip": "Assets\\CurrentScripts\\MClicks.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAUwBAAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T14:34:08.188Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Actions_Reading.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\Actions_Reading.cs",
+              "RelativeDocumentMoniker": "Assets\\CurrentScripts\\Actions_Reading.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\Actions_Reading.cs",
+              "RelativeToolTip": "Assets\\CurrentScripts\\Actions_Reading.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T14:32:20.91Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Actions(Reading).cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\Actions(Reading).cs",
+              "RelativeDocumentMoniker": "Assets\\CurrentScripts\\Actions(Reading).cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\Actions(Reading).cs",
+              "RelativeToolTip": "Assets\\CurrentScripts\\Actions(Reading).cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T14:30:58.925Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Actions.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\Actions.cs",
+              "RelativeDocumentMoniker": "Assets\\CurrentScripts\\Actions.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\Actions.cs",
+              "RelativeToolTip": "Assets\\CurrentScripts\\Actions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T14:29:08.541Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Books.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\Books.cs",
+              "RelativeDocumentMoniker": "Assets\\CurrentScripts\\Books.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\Books.cs",
+              "RelativeToolTip": "Assets\\CurrentScripts\\Books.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T11:32:41.408Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RightClick.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\RightClick.cs",
+              "RelativeDocumentMoniker": "Assets\\CurrentScripts\\RightClick.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\RightClick.cs",
+              "RelativeToolTip": "Assets\\CurrentScripts\\RightClick.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T11:19:15.262Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Ligh1Selected.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\Allscripts\\Ligh1Selected.cs",
+              "RelativeDocumentMoniker": "Assets\\Allscripts\\Ligh1Selected.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\Allscripts\\Ligh1Selected.cs",
+              "RelativeToolTip": "Assets\\Allscripts\\Ligh1Selected.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAwwB8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T11:16:03.102Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "NewMonoBehaviourScript1.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\NewMonoBehaviourScript1.cs",
+              "RelativeDocumentMoniker": "Assets\\CurrentScripts\\NewMonoBehaviourScript1.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\NewMonoBehaviourScript1.cs",
+              "RelativeToolTip": "Assets\\CurrentScripts\\NewMonoBehaviourScript1.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T02:18:38.349Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "NewMonoBehaviourScript.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\NewMonoBehaviourScript.cs",
+              "RelativeDocumentMoniker": "Assets\\CurrentScripts\\NewMonoBehaviourScript.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\NewMonoBehaviourScript.cs",
+              "RelativeToolTip": "Assets\\CurrentScripts\\NewMonoBehaviourScript.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T02:15:19.057Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "test.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\test.cs",
+              "RelativeDocumentMoniker": "Assets\\CurrentScripts\\test.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\test.cs",
+              "RelativeToolTip": "Assets\\CurrentScripts\\test.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T02:09:28.177Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "LabelFromAbstract.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\LabelFromAbstract.cs",
+              "RelativeDocumentMoniker": "Assets\\CurrentScripts\\LabelFromAbstract.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\LabelFromAbstract.cs",
+              "RelativeToolTip": "Assets\\CurrentScripts\\LabelFromAbstract.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T22:53:30.78Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "BookTrigger.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\BookTrigger.cs",
+              "RelativeDocumentMoniker": "Assets\\CurrentScripts\\BookTrigger.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\BookTrigger.cs",
+              "RelativeToolTip": "Assets\\CurrentScripts\\BookTrigger.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T22:35:37.608Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "AbstractLabel.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\AbstractLabel.cs",
+              "RelativeDocumentMoniker": "Assets\\CurrentScripts\\AbstractLabel.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\AbstractLabel.cs",
+              "RelativeToolTip": "Assets\\CurrentScripts\\AbstractLabel.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T22:05:42.578Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SelectFromAbstract.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\SelectFromAbstract.cs",
+              "RelativeDocumentMoniker": "Assets\\CurrentScripts\\SelectFromAbstract.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\SelectFromAbstract.cs",
+              "RelativeToolTip": "Assets\\CurrentScripts\\SelectFromAbstract.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T21:35:42.357Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "AbstractSelect.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\AbstractSelect.cs",
+              "RelativeDocumentMoniker": "Assets\\CurrentScripts\\AbstractSelect.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\AbstractSelect.cs",
+              "RelativeToolTip": "Assets\\CurrentScripts\\AbstractSelect.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAzwBUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T21:26:59.385Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AbstrctSelect.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\AbstrctSelect.cs",
+              "RelativeDocumentMoniker": "Assets\\CurrentScripts\\AbstrctSelect.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\AbstrctSelect.cs",
+              "RelativeToolTip": "Assets\\CurrentScripts\\AbstrctSelect.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T21:25:18.772Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CursorFromAbstract.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\CursorFromAbstract.cs",
+              "RelativeDocumentMoniker": "Assets\\CurrentScripts\\CursorFromAbstract.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\CursorFromAbstract.cs",
+              "RelativeToolTip": "Assets\\CurrentScripts\\CursorFromAbstract.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T21:16:28.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "AbstractCursor.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\AbstractCursor.cs",
+              "RelativeDocumentMoniker": "Assets\\CurrentScripts\\AbstractCursor.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\AbstractCursor.cs",
+              "RelativeToolTip": "Assets\\CurrentScripts\\AbstractCursor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T21:05:44.539Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "CursorSelect.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\CursorSelect.cs",
+              "RelativeDocumentMoniker": "Assets\\CurrentScripts\\CursorSelect.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\CursorSelect.cs",
+              "RelativeToolTip": "Assets\\CurrentScripts\\CursorSelect.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T16:09:20.155Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "BookSelect.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\BookSelect.cs",
+              "RelativeDocumentMoniker": "Assets\\CurrentScripts\\BookSelect.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\BookSelect.cs",
+              "RelativeToolTip": "Assets\\CurrentScripts\\BookSelect.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T16:02:13.821Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "MusicControl.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\MusicControl.cs",
+              "RelativeDocumentMoniker": "Assets\\CurrentScripts\\MusicControl.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\MusicControl.cs",
+              "RelativeToolTip": "Assets\\CurrentScripts\\MusicControl.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwBoAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T22:47:45.357Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Selected.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\Allscripts\\Selected.cs",
+              "RelativeDocumentMoniker": "Assets\\Allscripts\\Selected.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\Allscripts\\Selected.cs",
+              "RelativeToolTip": "Assets\\Allscripts\\Selected.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAYwAEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T19:12:17.155Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Interactions.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\Interactions.cs",
+              "RelativeDocumentMoniker": "Assets\\CurrentScripts\\Interactions.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\Interactions.cs",
+              "RelativeToolTip": "Assets\\CurrentScripts\\Interactions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T18:54:50.889Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "PlayerAnimations.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\PlayerAnimations.cs",
+              "RelativeDocumentMoniker": "Assets\\CurrentScripts\\PlayerAnimations.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\PlayerAnimations.cs",
+              "RelativeToolTip": "Assets\\CurrentScripts\\PlayerAnimations.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T12:46:32.387Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "FollowTarget.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\FollowTarget.cs",
+              "RelativeDocumentMoniker": "Assets\\CurrentScripts\\FollowTarget.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\FollowTarget.cs",
+              "RelativeToolTip": "Assets\\CurrentScripts\\FollowTarget.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T12:05:57.296Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "PlayerControl.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\PlayerControl.cs",
+              "RelativeDocumentMoniker": "Assets\\CurrentScripts\\PlayerControl.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\PlayerControl.cs",
+              "RelativeToolTip": "Assets\\CurrentScripts\\PlayerControl.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwCMAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T11:34:15.528Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Player2Controller.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\Allscripts\\Player2Controller.cs",
+              "RelativeDocumentMoniker": "Assets\\Allscripts\\Player2Controller.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\Allscripts\\Player2Controller.cs",
+              "RelativeToolTip": "Assets\\Allscripts\\Player2Controller.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBkAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T11:30:49.64Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "PlayerMovement.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\PlayerMovement.cs",
+              "RelativeDocumentMoniker": "Assets\\CurrentScripts\\PlayerMovement.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\PlayerMovement.cs",
+              "RelativeToolTip": "Assets\\CurrentScripts\\PlayerMovement.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwCoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T11:30:21.326Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "ScrollHerecy.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\ScrollHerecy.cs",
+              "RelativeDocumentMoniker": "Assets\\CurrentScripts\\ScrollHerecy.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\ScrollHerecy.cs",
+              "RelativeToolTip": "Assets\\CurrentScripts\\ScrollHerecy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T11:28:39.316Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ScrollDown.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\ScrollDown.cs",
+              "RelativeDocumentMoniker": "Assets\\CurrentScripts\\ScrollDown.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\ScrollDown.cs",
+              "RelativeToolTip": "Assets\\CurrentScripts\\ScrollDown.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T11:27:17.468Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ScrollDown.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\OldScripts\\ScrollDown.cs",
+              "RelativeDocumentMoniker": "Assets\\OldScripts\\ScrollDown.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\OldScripts\\ScrollDown.cs",
+              "RelativeToolTip": "Assets\\OldScripts\\ScrollDown.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T10:46:23.793Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ZoomTarget.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\OldScripts\\ZoomTarget.cs",
+              "RelativeDocumentMoniker": "Assets\\OldScripts\\ZoomTarget.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\OldScripts\\ZoomTarget.cs",
+              "RelativeToolTip": "Assets\\OldScripts\\ZoomTarget.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T10:30:03.552Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "FearTarget.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\FearTarget.cs",
+              "RelativeDocumentMoniker": "Assets\\CurrentScripts\\FearTarget.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\FearTarget.cs",
+              "RelativeToolTip": "Assets\\CurrentScripts\\FearTarget.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T23:59:07.055Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Unlock1.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\Unlock1.cs",
+              "RelativeDocumentMoniker": "Assets\\CurrentScripts\\Unlock1.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\Unlock1.cs",
+              "RelativeToolTip": "Assets\\CurrentScripts\\Unlock1.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwAcAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T23:25:28.698Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "TargetBottle.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\TargetBottle.cs",
+              "RelativeDocumentMoniker": "Assets\\CurrentScripts\\TargetBottle.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\TargetBottle.cs",
+              "RelativeToolTip": "Assets\\CurrentScripts\\TargetBottle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T22:54:05.299Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Ligh1Selected.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\Ligh1Selected.cs",
+              "RelativeDocumentMoniker": "Assets\\CurrentScripts\\Ligh1Selected.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\Ligh1Selected.cs",
+              "RelativeToolTip": "Assets\\CurrentScripts\\Ligh1Selected.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T21:29:45.068Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Selected.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\Selected.cs",
+              "RelativeDocumentMoniker": "Assets\\CurrentScripts\\Selected.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\Selected.cs",
+              "RelativeToolTip": "Assets\\CurrentScripts\\Selected.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T20:52:35.493Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Player2Controller.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\Player2Controller.cs",
+              "RelativeDocumentMoniker": "Assets\\CurrentScripts\\Player2Controller.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\Player2Controller.cs",
+              "RelativeToolTip": "Assets\\CurrentScripts\\Player2Controller.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T20:17:10.538Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Interactions.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\OldScripts\\Interactions.cs",
+              "RelativeDocumentMoniker": "Assets\\OldScripts\\Interactions.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\OldScripts\\Interactions.cs",
+              "RelativeToolTip": "Assets\\OldScripts\\Interactions.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAkwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T20:13:35.648Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Teletransport.cs",
+              "DocumentMoniker": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\Teletransport.cs",
+              "RelativeDocumentMoniker": "Assets\\CurrentScripts\\Teletransport.cs",
+              "ToolTip": "C:\\Users\\Martin\\Desktop\\Luis Moltrasio\\Commedia\\Assets\\CurrentScripts\\Teletransport.cs",
+              "RelativeToolTip": "Assets\\CurrentScripts\\Teletransport.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T19:57:48.204Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+fileFormatVersion: 2
+guid: 88b2020e34a5c98438eee104895c5f22
+AssetOrigin:
+  serializedVersion: 1
+  productId: 151347
+  packageName: RPG Medieval Times
+  packageVersion: 1.0
+  assetPath: Assets/RPG Medieval Times/RPG_Figths,Enemies,Danger_05.wav
+  uploadId: 322862
+AudioImporter:
+  externalObjects: {}
+  serializedVersion: 8
+  defaultSettings:
+    serializedVersion: 2
+    loadType: 2
+    sampleRateSetting: 0
+    sampleRateOverride: 44100
+    compressionFormat: 2
+    quality: 1
+    conversionMode: 0
+    preloadAudioData: 1
+  platformSettingOverrides: {}
+  forceToMono: 0
+  normalize: 1
+  loadInBackground: 0
+  ambisonic: 0
+  3D: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

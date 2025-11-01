@@ -1,0 +1,5 @@
+sceneSetups:
+- path: Assets/Demo0.1.8/StylizedNatureLite_Demo.unity
+  isLoaded: 1
+  isActive: 1
+  isSubScene: 0
